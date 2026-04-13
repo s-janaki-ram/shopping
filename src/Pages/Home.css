@@ -1,0 +1,16 @@
+/* Hero Section */
+.hero {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  margin: 0%;
+}
+
+/* Offers Section */
+.offers {
+  background-color: orange;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}

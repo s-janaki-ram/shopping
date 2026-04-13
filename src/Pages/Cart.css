@@ -1,0 +1,47 @@
+.cart-page {
+  padding: 20px;
+}
+
+/* Card Layout */
+.cart-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+/* Image Fix */
+.cart-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain; /* 🔥 no distortion */
+}
+
+/* Details */
+.cart-details {
+  flex: 1;
+}
+
+/* Buttons */
+.cart-actions button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+
+.cart-actions button:hover {
+  background-color: #0056b3;
+}
+
+/* Total */
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+}
